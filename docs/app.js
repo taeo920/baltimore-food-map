@@ -3,7 +3,7 @@ import { restaurantMap } from './map.js';
 
 const $ = selector => document.querySelector(selector);
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const normalize = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’']/g,'');
+const normalize = value => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’']/g,'').replace(/&/g,' and ');
 const statusNames = {want:'Want to go',visited:'Visited',favorite:'Favorites'};
 const statusIcons = {want:'bookmark',visited:'check',favorite:'heart'};
 const key = 'baltimore-food-map.lists.v1';
@@ -77,7 +77,7 @@ function matches(p){
   if(selection.cuisine.size&&!selection.cuisine.has(p.cuisine))return false;
   if(selection.tags.size&&!p.tags.some(t=>selection.tags.has(t)))return false;
   if(![...selection.diet].every(t=>p.diet.includes(t)))return false;
-  const haystack=normalize([p.name,p.neighborhood,p.cuisine,p.description,...p.tags,...p.diet].join(' '));
+  const haystack=normalize([p.name,p.neighborhood,p.address,p.locality,p.cuisine,p.description,...(p.aliases||[]),...p.tags,...p.diet].join(' '));
   return normalize($('#search').value.trim()).split(/\s+/).every(word=>haystack.includes(word));
 }
 function picture(p){
@@ -122,8 +122,8 @@ function openDetail(id){
   const p=data.find(r=>r.id===id);if(!p)return;
   opener=document.activeElement;activeId=id;
   const source=p.photo?'<div class="credits">Photo by <a href="'+esc(p.photo.source)+'" target="_blank" rel="noopener">'+esc(p.photo.author)+'</a> · <a href="'+esc(p.photo.licenseUrl)+'" target="_blank" rel="noopener">'+esc(p.photo.license)+'</a></div>':'';
-  const address=esc(p.address)+', Baltimore, MD';
-  const gallery='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+p.address+' Baltimore MD');
+  const address=p.address+', '+(p.locality||'Baltimore, MD');
+  const gallery='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.name+' '+address);
   const osm='https://www.openstreetmap.org/?mlat='+p.coordinates[0]+'&mlon='+p.coordinates[1]+'#map=18/'+p.coordinates.join('/');
   $('#detail-content').innerHTML='<div class="detail-photo">'+picture(p)+'<button id="close-detail" aria-label="Close details" autofocus>'+icon('x')+'</button></div><div class="detail-body">'+
     '<div class="cuisine">'+esc(p.cuisine)+'<b>·</b>'+priceGraphic(p.price)+'</div><h2 id="detail-title">'+esc(p.name)+'</h2>'+
@@ -132,7 +132,7 @@ function openDetail(id){
     (p.knownFor?'<h3>Known for</h3><p>'+esc(p.knownFor)+'</p>':'')+
     '<div class="info-row">'+icon('clock')+'<div><h3>Hours</h3><p>'+esc(p.hours)+'</p></div></div>'+
     '<div class="info-row">'+icon('car')+'<div><h3>Parking</h3><p>'+esc(p.parking)+'</p></div></div>'+
-    '<div class="info-row">'+icon('map-pin')+'<div><h3>Address</h3><p><a href="'+osm+'" target="_blank" rel="noopener">'+address+'</a></p></div></div>'+
+    '<div class="info-row">'+icon('map-pin')+'<div><h3>Address</h3><p><a href="'+osm+'" target="_blank" rel="noopener">'+esc(address)+'</a></p></div></div>'+
     '<div class="detail-tags">'+[...p.tags,...p.diet].map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>'+
     (p.dietNote?'<p class="diet-note">'+esc(p.dietNote)+'</p>':'')+
     '<div class="detail-links"><button id="show-pin" class="detail-link">'+icon('map-pin')+'Show on map</button>'+link(p.website,'Website','globe')+p.menus.map(m=>link(m.url,m.label,'book-open')).join('')+link(gallery,'Photos on Google Maps','camera')+'</div>'+source+'</div>';
@@ -176,7 +176,7 @@ function bind(){
 document.querySelectorAll('[data-icon]').forEach(el=>el.replaceWith(document.createRange().createContextualFragment(icon(el.dataset.icon))));
 try{
   const r=await fetch('./restaurants.json');if(!r.ok)throw Error('Directory unavailable');
-  data=await r.json();initFilters();atlas=restaurantMap(openDetail);bind();render();
+  data=await r.json();initFilters();atlas=restaurantMap(openDetail);bind();render(false);
 }catch(error){
   console.error(error);$('#cards').innerHTML='<div class="empty"><h3>The atlas couldn’t load</h3><p>Reload the page to try again.</p><button id="retry">Reload</button></div>';
   $('#retry').onclick=()=>location.reload();

@@ -19,7 +19,7 @@ const names = [
 ];
 
 export function restaurantMap(onSelect) {
-  const map = L.map('map', {zoomControl:false, zoomSnap:0.25, minZoom:10, maxZoom:19, attributionControl:true})
+  const map = L.map('map', {zoomControl:false, zoomSnap:0.25, minZoom:6, maxZoom:19, attributionControl:true})
     .setView([39.304,-76.609],13);
   map.attributionControl.setPrefix(false);
   const overview = L.imageOverlay('assets/baltimore.webp',bounds,{attribution:attribution + ' · <a href="https://openfreemap.org/">OpenFreeMap</a>',interactive:false}).addTo(map);
@@ -27,11 +27,13 @@ export function restaurantMap(onSelect) {
   const restaurants = L.layerGroup().addTo(map);
   const labels = L.layerGroup().addTo(map);
   const mapNotice = document.querySelector('#map-notice');
+  const mapHeading = document.querySelector('.map-heading span');
   map.createPane('atlasLabels').style.zIndex = 420;
   map.getPane('atlasLabels').style.pointerEvents = 'none';
-  let visible = [], all = [], lastZoom;
+  let visible = [], all = [], pendingFit = false;
   const markers = new Map();
   function updateBase() {
+    mapHeading.textContent = map.getZoom()<11 || !L.latLngBounds(bounds).contains(map.getCenter()) ? 'Maryland' : 'Baltimore, MD';
     const needsTiles = map.getZoom()>14 || !L.latLngBounds(bounds).contains(map.getBounds());
     if(needsTiles && !map.hasLayer(tiles)) tiles.addTo(map);
     if(!needsTiles && map.hasLayer(tiles)) map.removeLayer(tiles);
@@ -49,8 +51,10 @@ export function restaurantMap(onSelect) {
       }).addTo(labels);
     }
   }
-  tiles.on('tileerror',()=>{mapNotice.textContent='Street tiles unavailable. Use “Fit restaurants” for the local overview.';mapNotice.hidden=false;});
+  tiles.on('tileerror',()=>{mapNotice.textContent='Some OpenStreetMap tiles are unavailable.';mapNotice.hidden=false;});
+  tiles.on('loading',()=>{mapNotice.hidden=true;});
   map.on('moveend resize',updateBase);
+  updateBase();
   function fit(){
     const places=visible.length?visible:all;
     if(!places.length)return;
@@ -63,14 +67,17 @@ export function restaurantMap(onSelect) {
   document.querySelector('#zoom-in').onclick=()=>map.zoomIn(1);
   document.querySelector('#zoom-out').onclick=()=>map.zoomOut(1);
   document.querySelector('#fit').onclick=fit;
-  const resize=new ResizeObserver(()=>{map.invalidateSize();if(map.getSize().x && lastZoom===undefined){fit();lastZoom=map.getZoom();}});
-  resize.observe(document.querySelector('#map'));
+  function resize(){
+    map.invalidateSize();
+    if(pendingFit && map.getSize().x){pendingFit=false;fit();}
+  }
+  new ResizeObserver(resize).observe(document.querySelector('#map'));
   return {
     fit,locate(id){
       const marker=markers.get(id);if(!marker)return;
       map.invalidateSize();map.setView(marker.getLatLng(),14,{animate:false});
       marker.openTooltip();marker.getElement().focus({preventScroll:true});
-    },resize(){map.invalidateSize();fit();},
+    },resize,
     show(places, saved, directory, refit){
       visible=places;all=directory;restaurants.clearLayers();markers.clear();
       for(const p of places){
@@ -82,7 +89,10 @@ export function restaurantMap(onSelect) {
           .bindTooltip(label,{direction:'top',offset:[0,-38]}).on('click',()=>onSelect(p.id)).addTo(restaurants);
         markers.set(p.id,m);m.getElement().setAttribute('aria-label',p.name);
       }
-      if(refit && map.getSize().x)fit();
+      if(refit){
+        if(map.getSize().x)fit();
+        else pendingFit=true;
+      }
     }
   };
 }

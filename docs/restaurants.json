@@ -362,5 +362,1963 @@
       }
     ],
     "photo": null
+  },
+  {
+    "id": "himalayan-house",
+    "name": "Himalayan House",
+    "neighborhood": "Locust Point",
+    "address": "1522 E Fort Ave",
+    "locality": "Baltimore, MD",
+    "cuisine": "Nepalese & Indian",
+    "price": 2,
+    "tags": [
+      "Takeout",
+      "Lunch specials"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A family-run Nepalese and Indian restaurant on East Fort Avenue.",
+    "knownFor": "Momos, chicken tikka masala and lunch combos.",
+    "hours": "Mon and Wed–Thu 10 am–10 pm. Fri–Sat 10 am–10:30 pm. Sun 11 am–10 pm. Closed Tuesday.",
+    "parking": "Look for signed street parking nearby.",
+    "website": "https://www.thehimalayanhouse.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.thehimalayanhouse.com/menu"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.268863,
+      -76.593135
+    ]
+  },
+  {
+    "id": "angle-inn",
+    "name": "The Angle Inn",
+    "neighborhood": "East Baltimore",
+    "address": "5805 O’Donnell St",
+    "locality": "Baltimore, MD",
+    "cuisine": "American",
+    "price": 2,
+    "tags": [
+      "Pub",
+      "Late night"
+    ],
+    "diet": [],
+    "description": "A neighborhood bar and grill on O’Donnell Street.",
+    "knownFor": "Wings and pub fare.",
+    "hours": "Listings show daily service until 2 am. Call 410-633-6242 for opening and kitchen hours.",
+    "parking": "Look for signed street parking nearby.",
+    "website": "https://www.restaurantji.com/md/baltimore/angle-inn-/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.ubereats.com/store/the-angle-inn/FW6zny4ySvmmRPOZL8gcMg"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.281309,
+      -76.545613
+    ]
+  },
+  {
+    "id": "kocos-pub",
+    "name": "Koco’s Pub",
+    "neighborhood": "Lauraville",
+    "address": "4301 Harford Rd",
+    "locality": "Baltimore, MD",
+    "cuisine": "Seafood",
+    "price": 3,
+    "tags": [
+      "Pub",
+      "Crab cakes"
+    ],
+    "diet": [],
+    "description": "A family-run Harford Road pub built around jumbo lump crab cakes.",
+    "knownFor": "The 11-ounce jumbo lump crab cake and Mom’s crab soup.",
+    "hours": "Tue 4:30–9 pm. Wed–Fri 11 am–9 pm. Sat noon–9 pm. Closed Sunday and Monday.",
+    "parking": "Look on lower Weaver Avenue or Harford Road. The pub lists overflow parking at the Safeway, in the spaces nearest Harford Road.",
+    "website": "https://kocospub.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://kocospub.com/menu/"
+      }
+    ],
+    "photo": null,
+    "aliases": [
+      "Koko’s",
+      "Kokos",
+      "Kocos"
+    ],
+    "coordinates": [
+      39.338718,
+      -76.573412
+    ]
+  },
+  {
+    "id": "kippo-ramen",
+    "name": "Kippo Ramen",
+    "neighborhood": "Fell’s Point",
+    "address": "606 S Broadway",
+    "locality": "Baltimore, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Neighborhood spot"
+    ],
+    "diet": [],
+    "description": "A Broadway ramen shop with sushi, rice dishes and sake.",
+    "knownFor": "Ramen and sushi.",
+    "hours": "Mon 5–8:30 pm. Tue–Thu 11:30 am–2:30 pm and 5–8:30 pm. Fri same lunch, dinner until 10 pm. Sat 11:30 am–10 pm. Sun 11:30 am–8:30 pm.",
+    "parking": "Look for metered spaces on Broadway or a paid Fell’s Point garage.",
+    "website": "https://www.kipporamen.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.kipporamen.com/online-menu"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.284456,
+      -76.593669
+    ]
+  },
+  {
+    "id": "toki-underground",
+    "name": "Toki Underground",
+    "neighborhood": "Harwood",
+    "address": "2731 Greenmount Ave",
+    "locality": "Baltimore, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Cocktails"
+    ],
+    "diet": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "description": "A Greenmount Avenue ramen bar with dumplings, buns and cocktails.",
+    "knownFor": "Toki Classic Ramen and spicy mala garlic tonkotsu.",
+    "hours": "Check the Baltimore reservation page for current seatings. Published schedules differ.",
+    "parking": "Try Greenmount Avenue or the lot at Greenmount and 28th, as recommended by the restaurant.",
+    "website": "https://resy.com/cities/baltimore-md/venues/toki-underground-baltimore",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://tokiunderground.squarespace.com/menu"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.321583,
+      -76.609442
+    ]
+  },
+  {
+    "id": "uma-uma",
+    "name": "Uma Uma Ramen",
+    "neighborhood": "Ellicott City",
+    "address": "9380 Baltimore National Pike, Suite 102",
+    "locality": "Ellicott City, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "An Ellicott City ramen shop with Japanese small plates and rice bowls.",
+    "knownFor": "Tonkotsu ramen and steamed pork buns.",
+    "hours": "Daily 11 am–9 pm.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.theumauma.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.theumauma.com/menu"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.277786,
+      -76.835045
+    ]
+  },
+  {
+    "id": "ramen-utsuke",
+    "name": "Ramen Utsuke",
+    "neighborhood": "Inner Harbor",
+    "address": "414 Light St, Suite 103",
+    "locality": "Baltimore, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [],
+    "description": "A Light Street ramen shop beside the Inner Harbor.",
+    "knownFor": "Ramen, rice bowls and Japanese sides.",
+    "hours": "Mon–Thu 11:30 am–2:30 pm and 5–8:30 pm. Fri–Sat same lunch, dinner until 9 pm. Sun 11:30 am–8:30 pm. Kitchen closes 15 minutes early.",
+    "parking": "Ask for the parking discount at 414 Light St Parking. Validation is unavailable during Ravens home games.",
+    "website": "https://www.ramenutsuke.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.ramenutsuke.com/menu-online"
+      },
+      {
+        "label": "Drinks menu",
+        "url": "https://www.ramenutsuke.com/copy-of-menu-ramen-pdf-1"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.284049,
+      -76.613367
+    ]
+  },
+  {
+    "id": "ravage-deli",
+    "name": "Ravage Deli",
+    "neighborhood": "Perry Hall",
+    "address": "9636 Belair Rd",
+    "locality": "Nottingham, MD",
+    "cuisine": "Deli",
+    "price": 2,
+    "tags": [
+      "Sandwiches",
+      "Takeout"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Belair Road deli that serves hot and cold sandwiches, soups and salads.",
+    "knownFor": "Maryland crab grilled cheese.",
+    "hours": "Listed Wed–Sun 11 am–8 pm. Call 410-529-3354 to confirm.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.facebook.com/RavageDeli",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://ravagedeli.kwickmenu.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.413978,
+      -76.462581
+    ]
+  },
+  {
+    "id": "clavel",
+    "name": "Clavel",
+    "neighborhood": "Remington",
+    "address": "225 W 23rd St",
+    "locality": "Baltimore, MD",
+    "cuisine": "Mexican",
+    "price": 3,
+    "tags": [
+      "Date night",
+      "Cocktails"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Sinaloa-inspired taqueria and mezcal bar in Remington.",
+    "knownFor": "Cochinita pibil tacos, ceviche and mezcal.",
+    "hours": "Mon–Thu 5–10 pm. Fri–Sat 5–11 pm. Closed Sunday.",
+    "parking": "Use signed street parking. Huntington Avenue south of 23rd Street is permit-only.",
+    "website": "https://barclavel.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://barclavel.com/menu/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.315079,
+      -76.620309
+    ]
+  },
+  {
+    "id": "of-love-and-regret",
+    "name": "Of Love & Regret",
+    "neighborhood": "Canton",
+    "address": "1028 S Conkling St",
+    "locality": "Baltimore, MD",
+    "cuisine": "American",
+    "price": 3,
+    "tags": [
+      "Brunch",
+      "Cocktails",
+      "Happy hour"
+    ],
+    "diet": [
+      "Vegetarian",
+      "Gluten free"
+    ],
+    "description": "A Canton restaurant with craft cocktails, a seasonal dinner menu and weekend brunch.",
+    "knownFor": "Handmade pierogies, cocktails and weekend brunch.",
+    "hours": "Tue–Wed 4–9:30 pm. Thu 11 am–3 pm and 4–9:30 pm. Fri 11 am–3 pm and 4–11 pm. Sat 10 am–3 pm and 4–11 pm. Sun 10 am–3 pm and 4–8 pm. Closed Monday.",
+    "parking": "Look for signed street parking nearby.",
+    "website": "https://www.olarbmore.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.toasttab.com/online/ofloveandregret"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.281262,
+      -76.566889
+    ]
+  },
+  {
+    "id": "costas-dundalk",
+    "name": "Costa’s Inn — Dundalk",
+    "neighborhood": "Dundalk",
+    "address": "4100 North Point Blvd",
+    "locality": "Dundalk, MD",
+    "cuisine": "Seafood",
+    "price": 3,
+    "tags": [
+      "Crab cakes",
+      "Sit-down"
+    ],
+    "diet": [
+      "Gluten free"
+    ],
+    "description": "The original North Point Boulevard crab house.",
+    "knownFor": "Steamed crabs and jumbo lump crab cakes.",
+    "hours": "Sun–Thu 11 am–9 pm. Fri–Sat 11 am–10 pm.",
+    "parking": "Use the restaurant lot off North Point Boulevard.",
+    "website": "https://www.costasinn.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.toasttab.com/online/costas-inn-4100-north-point-blvd"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.266094,
+      -76.467231
+    ]
+  },
+  {
+    "id": "costas-timonium",
+    "name": "Costa’s Inn — Timonium",
+    "neighborhood": "Timonium",
+    "address": "2200 York Rd",
+    "locality": "Timonium, MD",
+    "cuisine": "Seafood",
+    "price": 3,
+    "tags": [
+      "Crab cakes",
+      "Sit-down"
+    ],
+    "diet": [],
+    "description": "The Maryland State Fairgrounds location, upstairs in the grandstand.",
+    "knownFor": "Crab cakes, crab soup and crab dip.",
+    "hours": "Closes at 9 pm Sun–Thu and 10 pm Fri–Sat. Check the location for opening times.",
+    "parking": "Use fairgrounds parking and enter the grandstand. The restaurant is on the second floor.",
+    "website": "https://www.costasinntimonium.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.costasinntimonium.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.447287,
+      -76.629308
+    ]
+  },
+  {
+    "id": "corner-stable-cockeysville",
+    "name": "The Corner Stable — Cockeysville",
+    "neighborhood": "Cockeysville",
+    "address": "9942 York Rd",
+    "locality": "Cockeysville, MD",
+    "cuisine": "American",
+    "price": 2,
+    "tags": [
+      "Ribs",
+      "Crab cakes"
+    ],
+    "diet": [],
+    "description": "A casual Maryland ribs and crab cake restaurant.",
+    "knownFor": "Danish baby back ribs and half-pound crab cakes.",
+    "hours": "Daily 11 am–9 pm.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://cornerstable.com/contact-us",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://cornerstable.com/order/thecornerstable-cockeysville"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.462393,
+      -76.635714
+    ]
+  },
+  {
+    "id": "corner-stable-columbia",
+    "name": "The Corner Stable — Columbia",
+    "neighborhood": "Columbia",
+    "address": "8630 Guilford Rd",
+    "locality": "Columbia, MD",
+    "cuisine": "American",
+    "price": 2,
+    "tags": [
+      "Ribs",
+      "Crab cakes"
+    ],
+    "diet": [],
+    "description": "A casual Maryland ribs and crab cake restaurant.",
+    "knownFor": "Danish baby back ribs and half-pound crab cakes.",
+    "hours": "Check the linked branch page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://cornerstable.com/contact-us",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://cornerstable.com/order/thecornerstable-columbia"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.171286,
+      -76.86496
+    ]
+  },
+  {
+    "id": "taco-love-white-marsh",
+    "name": "Taco Love Grill — White Marsh",
+    "neighborhood": "White Marsh",
+    "address": "11550 Philadelphia Rd, Suites 109–110",
+    "locality": "White Marsh, MD",
+    "cuisine": "Mexican",
+    "price": 2,
+    "tags": [
+      "Tacos",
+      "Birria"
+    ],
+    "diet": [
+      "Vegetarian",
+      "Gluten free"
+    ],
+    "description": "A Mexican restaurant serving tacos, birria, fajitas and margaritas.",
+    "knownFor": "Quesabirria and tacos.",
+    "hours": "Mon–Thu 11:30 am–9 pm. Fri–Sat 11:30 am–10 pm. Check the location for Sunday hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.tacolovegrill.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.tacolovegrill.com/taco-love-white-marsh/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.406092,
+      -76.413823
+    ]
+  },
+  {
+    "id": "taco-love-locust-point",
+    "name": "Taco Love Grill — Locust Point",
+    "neighborhood": "Locust Point",
+    "address": "1724 Whetstone Way",
+    "locality": "Baltimore, MD",
+    "cuisine": "Mexican",
+    "price": 2,
+    "tags": [
+      "Tacos",
+      "Birria"
+    ],
+    "diet": [
+      "Vegetarian",
+      "Gluten free"
+    ],
+    "description": "A Mexican restaurant serving tacos, birria, fajitas and margaritas.",
+    "knownFor": "Quesabirria and tacos.",
+    "hours": "Check the linked branch page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.tacolovegrill.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.tacolovegrill.com/taco-love-grill/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.269026,
+      -76.599936
+    ]
+  },
+  {
+    "id": "taco-love-cross-street",
+    "name": "Taco Love Grill — Cross Street Market",
+    "neighborhood": "Federal Hill",
+    "address": "1065 S Charles St",
+    "locality": "Baltimore, MD",
+    "cuisine": "Mexican",
+    "price": 2,
+    "tags": [
+      "Tacos",
+      "Birria"
+    ],
+    "diet": [],
+    "description": "A birria counter inside Cross Street Market.",
+    "knownFor": "Quesabirria and tacos.",
+    "hours": "Check the linked branch page for current hours.",
+    "parking": "Try the posted market-area meters or a Federal Hill garage.",
+    "website": "https://www.tacolovegrill.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.tacolovegrill.com/taco-love-grill-at-cross-st-market/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.27727,
+      -76.614344
+    ]
+  },
+  {
+    "id": "rr-taqueria-downtown",
+    "name": "R&R Taqueria — Downtown Baltimore",
+    "neighborhood": "Downtown Baltimore",
+    "address": "2 E Lombard St",
+    "locality": "Baltimore, MD",
+    "cuisine": "Mexican",
+    "price": 1,
+    "tags": [
+      "Tacos",
+      "Takeout"
+    ],
+    "diet": [],
+    "description": "Mexico City–style street tacos and Mexican staples.",
+    "knownFor": "Tacos with onion, cilantro and house salsas.",
+    "hours": "Official listings show conflicting hours. Confirm service before visiting.",
+    "parking": "Look for signed street parking nearby.",
+    "website": "https://www.rrtaqueria.com/hours-locations",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.rrtaqueria.com/menu/baltimore"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.287799,
+      -76.614968
+    ]
+  },
+  {
+    "id": "rr-taqueria-honeygo",
+    "name": "R&R Taqueria — Perry Hall",
+    "neighborhood": "Perry Hall",
+    "address": "5005 Honeygo Center Dr, Suite 105",
+    "locality": "Perry Hall, MD",
+    "cuisine": "Mexican",
+    "price": 1,
+    "tags": [
+      "Tacos",
+      "Takeout"
+    ],
+    "diet": [],
+    "description": "Mexico City–style street tacos and Mexican staples.",
+    "knownFor": "Tacos with onion, cilantro and house salsas.",
+    "hours": "Check the linked branch page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.rrtaqueria.com/hours-locations",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.toasttab.com/online/r-r-taqueria-honeygo-5005-honeygo-center-drive"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.404633,
+      -76.443623
+    ]
+  },
+  {
+    "id": "rr-taqueria-express",
+    "name": "R&R Taqueria — Charles Village Express",
+    "neighborhood": "Charles Village",
+    "address": "416 E 30th St",
+    "locality": "Baltimore, MD",
+    "cuisine": "Mexican",
+    "price": 1,
+    "tags": [
+      "Tacos",
+      "Takeout"
+    ],
+    "diet": [],
+    "description": "Mexico City–style street tacos and Mexican staples.",
+    "knownFor": "Tacos with onion, cilantro and house salsas.",
+    "hours": "Pickup and delivery only. Check the ordering page for hours.",
+    "parking": "Look for signed street parking nearby.",
+    "website": "https://www.rrtaqueria.com/hours-locations",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.rrtaqueria.com/order-online"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.324802,
+      -76.610739
+    ]
+  },
+  {
+    "id": "akira-canton",
+    "name": "Akira Ramen — Canton",
+    "neighborhood": "Canton",
+    "address": "3731 Boston St",
+    "locality": "Baltimore, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Japanese ramen and izakaya restaurant serving several styles of broth and small plates.",
+    "knownFor": "Tonkotsu and spicy ramen with house-made noodles.",
+    "hours": "Sun–Thu 11:30 am–9 pm. Fri–Sat 11:30 am–9:30 pm.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.akiraramenbaltimore.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.akiraramenbaltimore.com/menu/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.277076,
+      -76.565007
+    ]
+  },
+  {
+    "id": "akira-rockville",
+    "name": "Akira Ramen — Rockville",
+    "neighborhood": "Rockville",
+    "address": "1800 Rockville Pike, Suite H1",
+    "locality": "Rockville, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Japanese ramen and izakaya restaurant serving several styles of broth and small plates.",
+    "knownFor": "Tonkotsu and spicy ramen with house-made noodles.",
+    "hours": "Select this branch on the ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.akiraramenizakaya.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.peblla.com/akira/store"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.060328,
+      -77.122547
+    ]
+  },
+  {
+    "id": "akira-columbia",
+    "name": "Akira Ramen — Columbia",
+    "neighborhood": "Columbia",
+    "address": "10101 Twin Rivers Rd, Suite C2-100",
+    "locality": "Columbia, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Japanese ramen and izakaya restaurant serving several styles of broth and small plates.",
+    "knownFor": "Tonkotsu and spicy ramen with house-made noodles.",
+    "hours": "Select this branch on the ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.akiraramenizakaya.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.peblla.com/akira/store"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.215368,
+      -76.866076
+    ]
+  },
+  {
+    "id": "akira-white-marsh",
+    "name": "Akira Ramen — White Marsh",
+    "neighborhood": "White Marsh",
+    "address": "8133 Honeygo Blvd, Suite A",
+    "locality": "Nottingham, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Japanese ramen and izakaya restaurant serving several styles of broth and small plates.",
+    "knownFor": "Tonkotsu and spicy ramen with house-made noodles.",
+    "hours": "Select this branch on the ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.akiraramenizakaya.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.peblla.com/akira/store"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.371801,
+      -76.465092
+    ]
+  },
+  {
+    "id": "akira-towson",
+    "name": "Akira Ramen — Towson",
+    "neighborhood": "Towson",
+    "address": "1 E Joppa Rd, Suite 165A",
+    "locality": "Towson, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Japanese ramen and izakaya restaurant serving several styles of broth and small plates.",
+    "knownFor": "Tonkotsu and spicy ramen with house-made noodles.",
+    "hours": "Select this branch on the ordering page for current hours.",
+    "parking": "Use the Towson Town Center garage.",
+    "website": "https://www.akiraramenizakaya.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.peblla.com/akira/store"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.401826,
+      -76.601991
+    ]
+  },
+  {
+    "id": "akira-gambrills",
+    "name": "Akira Ramen — Gambrills",
+    "neighborhood": "Gambrills",
+    "address": "1417 S Main Chapel Way, Suite 108",
+    "locality": "Gambrills, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Japanese ramen and izakaya restaurant serving several styles of broth and small plates.",
+    "knownFor": "Tonkotsu and spicy ramen with house-made noodles.",
+    "hours": "Select this branch on the ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.akiraramenizakaya.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.peblla.com/akira/store"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.032495,
+      -76.685493
+    ]
+  },
+  {
+    "id": "akira-owings-mills",
+    "name": "Akira Ramen — Owings Mills",
+    "neighborhood": "Owings Mills",
+    "address": "10200 Mill Run Cir, Suite 104",
+    "locality": "Owings Mills, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Japanese ramen and izakaya restaurant serving several styles of broth and small plates.",
+    "knownFor": "Tonkotsu and spicy ramen with house-made noodles.",
+    "hours": "Mon–Thu 11:30 am–9:30 pm. Fri–Sat 11:30 am–10 pm. Sun noon–9 pm.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.owingsmillsakiraramen.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.peblla.com/akira/store"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.404821,
+      -76.791152
+    ]
+  },
+  {
+    "id": "akira-westminster",
+    "name": "Akira Ramen — Westminster",
+    "neighborhood": "Westminster",
+    "address": "140 Englar Rd, Suite 8",
+    "locality": "Westminster, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Japanese ramen and izakaya restaurant serving several styles of broth and small plates.",
+    "knownFor": "Tonkotsu and spicy ramen with house-made noodles.",
+    "hours": "Select this branch on the ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.akiraramenizakaya.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.peblla.com/akira/store"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.58192,
+      -76.991162
+    ]
+  },
+  {
+    "id": "akira-gaithersburg",
+    "name": "Akira Ramen — Gaithersburg",
+    "neighborhood": "Gaithersburg",
+    "address": "105 Paramount Dr",
+    "locality": "Gaithersburg, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Japanese ramen and izakaya restaurant serving several styles of broth and small plates.",
+    "knownFor": "Tonkotsu and spicy ramen with house-made noodles.",
+    "hours": "Select this branch on the ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.akiraramenizakaya.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.peblla.com/akira/store"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.159826,
+      -77.221524
+    ]
+  },
+  {
+    "id": "akira-urbana",
+    "name": "Akira Ramen — Urbana",
+    "neighborhood": "Urbana",
+    "address": "3290 Bennett Creek Ave, Unit D",
+    "locality": "Frederick, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Japanese ramen and izakaya restaurant serving several styles of broth and small plates.",
+    "knownFor": "Tonkotsu and spicy ramen with house-made noodles.",
+    "hours": "Select this branch on the ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://www.akiraramenfrederick.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://order.peblla.com/akira/store"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.323419,
+      -77.352559
+    ]
+  },
+  {
+    "id": "naz-annapolis",
+    "name": "Naz’s Halal Food — Annapolis",
+    "neighborhood": "Annapolis",
+    "address": "2510 Riva Road",
+    "locality": "Annapolis, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-annapolis/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      38.980791,
+      -76.545876
+    ]
+  },
+  {
+    "id": "naz-bel-air",
+    "name": "Naz’s Halal Food — Bel Air",
+    "neighborhood": "Bel Air",
+    "address": "550 Baltimore Pike",
+    "locality": "Bel Air, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-bel-air/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.525503,
+      -76.355509
+    ]
+  },
+  {
+    "id": "naz-bowie",
+    "name": "Naz’s Halal Food — Bowie",
+    "neighborhood": "Bowie",
+    "address": "15511 Annapolis Rd",
+    "locality": "Bowie, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-bowie/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      38.979472,
+      -76.734449
+    ]
+  },
+  {
+    "id": "naz-burtonsville",
+    "name": "Naz’s Halal Food — Burtonsville",
+    "neighborhood": "Burtonsville",
+    "address": "15636 Old Columbia Pike",
+    "locality": "Burtonsville, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-burtonsville/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.118019,
+      -76.93237
+    ]
+  },
+  {
+    "id": "naz-clinton",
+    "name": "Naz’s Halal Food — Clinton",
+    "neighborhood": "Clinton",
+    "address": "8909 Woodyard Road",
+    "locality": "Clinton, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-clinton/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      38.767308,
+      -76.887494
+    ]
+  },
+  {
+    "id": "naz-columbia",
+    "name": "Naz’s Halal Food — Columbia",
+    "neighborhood": "Columbia",
+    "address": "10100 Twin Rivers Rd",
+    "locality": "Columbia, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-columbia/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.215352,
+      -76.864901
+    ]
+  },
+  {
+    "id": "naz-dundalk",
+    "name": "Naz’s Halal Food — Dundalk",
+    "neighborhood": "Dundalk",
+    "address": "1413 Merritt Blvd",
+    "locality": "Dundalk, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-dundalk/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.277779,
+      -76.504208
+    ]
+  },
+  {
+    "id": "naz-ellicott-city",
+    "name": "Naz’s Halal Food — Ellicott City",
+    "neighborhood": "Ellicott City",
+    "address": "8450 Baltimore National Pike",
+    "locality": "Ellicott City, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-ellicott-city/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.285419,
+      -76.806154
+    ]
+  },
+  {
+    "id": "naz-frederick",
+    "name": "Naz’s Halal Food — Frederick",
+    "neighborhood": "Frederick",
+    "address": "1080 W Patrick St",
+    "locality": "Frederick, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-frederick/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.417174,
+      -77.44458
+    ]
+  },
+  {
+    "id": "naz-gaithersburg",
+    "name": "Naz’s Halal Food — Gaithersburg",
+    "neighborhood": "Gaithersburg",
+    "address": "522 N Frederick Ave",
+    "locality": "Gaithersburg, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-gaithersburg/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.149003,
+      -77.207945
+    ]
+  },
+  {
+    "id": "naz-germantown",
+    "name": "Naz’s Halal Food — Germantown",
+    "neighborhood": "Germantown",
+    "address": "13025 Wisteria Dr",
+    "locality": "Germantown, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-germantown/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.177824,
+      -77.271544
+    ]
+  },
+  {
+    "id": "naz-glen-burnie",
+    "name": "Naz’s Halal Food — Glen Burnie (7509 Ritchie Hwy)",
+    "neighborhood": "Glen Burnie",
+    "address": "7509 Ritchie Hwy",
+    "locality": "Glen Burnie, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Sun–Thu 10:30 am–2 am. Fri–Sat 10:30 am–4 am.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-glen-burnie/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.ubereats.com/store/nazs-halal-food-ritchie/7Ivw5ReEW1mbdEc2k8Rt6w"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.161083,
+      -76.621061
+    ]
+  },
+  {
+    "id": "naz-odenton",
+    "name": "Naz’s Halal Food — Odenton",
+    "neighborhood": "Odenton",
+    "address": "1147 Annapolis Rd",
+    "locality": "Odenton, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-odenton/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.081253,
+      -76.689081
+    ]
+  },
+  {
+    "id": "naz-reisterstown",
+    "name": "Naz’s Halal Food — Reisterstown",
+    "neighborhood": "Reisterstown",
+    "address": "11927 Reisterstown Rd",
+    "locality": "Reisterstown, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Sun–Thu 10:30 am–2 am. Fri–Sat 10:30 am–4 am.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-reisterstown/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.447771,
+      -76.814934
+    ]
+  },
+  {
+    "id": "naz-rockville",
+    "name": "Naz’s Halal Food — Rockville",
+    "neighborhood": "Rockville",
+    "address": "1040 Rockville Pike",
+    "locality": "Rockville, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-rockville/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.072893,
+      -77.133801
+    ]
+  },
+  {
+    "id": "naz-takoma-park",
+    "name": "Naz’s Halal Food — Takoma Park",
+    "neighborhood": "Takoma Park",
+    "address": "7671 New Hampshire Ave",
+    "locality": "Takoma Park, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-takoma-park/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      38.987813,
+      -76.987714
+    ]
+  },
+  {
+    "id": "naz-towson",
+    "name": "Naz’s Halal Food — Towson",
+    "neighborhood": "Towson",
+    "address": "1252 Putty Hill Ave",
+    "locality": "Towson, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-towson/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.393157,
+      -76.582461
+    ]
+  },
+  {
+    "id": "naz-waldorf",
+    "name": "Naz’s Halal Food — Waldorf",
+    "neighborhood": "Waldorf",
+    "address": "3716 Crain Hwy",
+    "locality": "Waldorf, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-waldorf/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      38.61012,
+      -76.92696
+    ]
+  },
+  {
+    "id": "naz-white-marsh",
+    "name": "Naz’s Halal Food — White Marsh",
+    "neighborhood": "White Marsh",
+    "address": "7972 Honeygo Blvd",
+    "locality": "Baltimore, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-white-marsh/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.372914,
+      -76.471664
+    ]
+  },
+  {
+    "id": "naz-white-oak",
+    "name": "Naz’s Halal Food — White Oak",
+    "neighborhood": "White Oak",
+    "address": "11209 New Hampshire Ave",
+    "locality": "Silver Spring, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-white-oak/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.040017,
+      -76.990568
+    ]
+  },
+  {
+    "id": "naz-wilkens",
+    "name": "Naz’s Halal Food — Wilkens Avenue",
+    "neighborhood": "Wilkens Avenue",
+    "address": "4644 Wilkens Ave",
+    "locality": "Baltimore, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Sun–Thu 10:30 am–2 am. Fri–Sat 10:30 am–4 am.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-wilkens/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.264956,
+      -76.698671
+    ]
+  },
+  {
+    "id": "naz-woodmore",
+    "name": "Naz’s Halal Food — Woodmore",
+    "neighborhood": "Woodmore",
+    "address": "2019 St Josephs Dr #107",
+    "locality": "Bowie, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Check the branch listing or ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/stores/nazs-halal-food-woodmore/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://nazshalal.com/"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      38.916628,
+      -76.844332
+    ]
+  },
+  {
+    "id": "kpot-catonsville",
+    "name": "KPOT Korean BBQ & Hot Pot — Catonsville",
+    "neighborhood": "Catonsville",
+    "address": "718 N Rolling Rd",
+    "locality": "Catonsville, MD",
+    "cuisine": "Korean",
+    "price": 3,
+    "tags": [
+      "All you can eat",
+      "Hot pot"
+    ],
+    "diet": [],
+    "description": "All-you-can-eat Korean barbecue and hot pot cooked at the table.",
+    "knownFor": "Tabletop grills and hot pot with a choice of broths.",
+    "hours": "See the branch page for current hours and last seating.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://thekpot.com/location/catonsville/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://thekpot.com/location/catonsville/"
+      }
+    ],
+    "photo": null,
+    "aliases": [
+      "KPOT Korean Barbeque & Hot Pot",
+      "KPOT Korean Barbecue & Hot Pot"
+    ],
+    "coordinates": [
+      39.281386,
+      -76.75439
+    ]
+  },
+  {
+    "id": "kpot-frederick",
+    "name": "KPOT Korean BBQ & Hot Pot — Frederick",
+    "neighborhood": "Frederick",
+    "address": "5269 Buckeystown Pike",
+    "locality": "Frederick, MD",
+    "cuisine": "Korean",
+    "price": 3,
+    "tags": [
+      "All you can eat",
+      "Hot pot"
+    ],
+    "diet": [],
+    "description": "All-you-can-eat Korean barbecue and hot pot cooked at the table.",
+    "knownFor": "Tabletop grills and hot pot with a choice of broths.",
+    "hours": "See the branch page for current hours and last seating.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://thekpot.com/location/frederick-buckeystown-pike/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://thekpot.com/location/frederick-buckeystown-pike/"
+      }
+    ],
+    "photo": null,
+    "aliases": [
+      "KPOT Korean Barbeque & Hot Pot",
+      "KPOT Korean Barbecue & Hot Pot"
+    ],
+    "coordinates": [
+      39.371422,
+      -77.411354
+    ]
+  },
+  {
+    "id": "kpot-germantown",
+    "name": "KPOT Korean BBQ & Hot Pot — Germantown",
+    "neighborhood": "Germantown",
+    "address": "19727 Frederick Road",
+    "locality": "Germantown, MD",
+    "cuisine": "Korean",
+    "price": 3,
+    "tags": [
+      "All you can eat",
+      "Hot pot"
+    ],
+    "diet": [],
+    "description": "All-you-can-eat Korean barbecue and hot pot cooked at the table.",
+    "knownFor": "Tabletop grills and hot pot with a choice of broths.",
+    "hours": "See the branch page for current hours and last seating.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://thekpot.com/location/germantown-frederick/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://thekpot.com/location/germantown-frederick/"
+      }
+    ],
+    "photo": null,
+    "aliases": [
+      "KPOT Korean Barbeque & Hot Pot",
+      "KPOT Korean Barbecue & Hot Pot"
+    ],
+    "coordinates": [
+      39.178756,
+      -77.238365
+    ]
+  },
+  {
+    "id": "kpot-hagerstown",
+    "name": "KPOT Korean BBQ & Hot Pot — Hagerstown",
+    "neighborhood": "Hagerstown",
+    "address": "17830 Garland Groh Blvd.",
+    "locality": "Hagerstown, MD",
+    "cuisine": "Korean",
+    "price": 3,
+    "tags": [
+      "All you can eat",
+      "Hot pot"
+    ],
+    "diet": [],
+    "description": "All-you-can-eat Korean barbecue and hot pot cooked at the table.",
+    "knownFor": "Tabletop grills and hot pot with a choice of broths.",
+    "hours": "Sun–Thu 11:30 am–9:30 pm. Fri–Sat 11:30 am–10:30 pm.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://thekpot.com/location/hagerstown-garland-groh-blvd/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://thekpot.com/location/hagerstown-garland-groh-blvd/"
+      }
+    ],
+    "photo": null,
+    "aliases": [
+      "KPOT Korean Barbeque & Hot Pot",
+      "KPOT Korean Barbecue & Hot Pot"
+    ],
+    "coordinates": [
+      39.655343,
+      -77.748821
+    ]
+  },
+  {
+    "id": "kpot-laurel",
+    "name": "KPOT Korean BBQ & Hot Pot — Laurel",
+    "neighborhood": "Laurel",
+    "address": "351 Montrose Avenue",
+    "locality": "Laurel, MD",
+    "cuisine": "Korean",
+    "price": 3,
+    "tags": [
+      "All you can eat",
+      "Hot pot"
+    ],
+    "diet": [],
+    "description": "All-you-can-eat Korean barbecue and hot pot cooked at the table.",
+    "knownFor": "Tabletop grills and hot pot with a choice of broths.",
+    "hours": "Sun–Thu noon–11 pm. Fri–Sat noon–midnight.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://thekpot.com/location/laurel-maryland/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://thekpot.com/location/laurel-maryland/"
+      }
+    ],
+    "photo": null,
+    "aliases": [
+      "KPOT Korean Barbeque & Hot Pot",
+      "KPOT Korean Barbecue & Hot Pot"
+    ],
+    "coordinates": [
+      39.096893,
+      -76.855037
+    ]
+  },
+  {
+    "id": "kpot-rockville",
+    "name": "KPOT Korean BBQ & Hot Pot — Rockville",
+    "neighborhood": "Rockville",
+    "address": "5550 Randolph Rd",
+    "locality": "Rockville, MD",
+    "cuisine": "Korean",
+    "price": 3,
+    "tags": [
+      "All you can eat",
+      "Hot pot"
+    ],
+    "diet": [],
+    "description": "All-you-can-eat Korean barbecue and hot pot cooked at the table.",
+    "knownFor": "Tabletop grills and hot pot with a choice of broths.",
+    "hours": "See the branch page for current hours and last seating.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://thekpot.com/location/rockville/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://thekpot.com/location/rockville/"
+      }
+    ],
+    "photo": null,
+    "aliases": [
+      "KPOT Korean Barbeque & Hot Pot",
+      "KPOT Korean Barbecue & Hot Pot"
+    ],
+    "coordinates": [
+      39.053267,
+      -77.108393
+    ]
+  },
+  {
+    "id": "kpot-towson",
+    "name": "KPOT Korean BBQ & Hot Pot — Towson",
+    "neighborhood": "Towson",
+    "address": "10 W Pennsylvania Ave",
+    "locality": "Towson, MD",
+    "cuisine": "Korean",
+    "price": 3,
+    "tags": [
+      "All you can eat",
+      "Hot pot"
+    ],
+    "diet": [],
+    "description": "All-you-can-eat Korean barbecue and hot pot cooked at the table.",
+    "knownFor": "Tabletop grills and hot pot with a choice of broths.",
+    "hours": "Sun–Thu noon–10:30 pm. Fri–Sat noon–11:30 pm. Last seating one hour before closing.",
+    "parking": "Try the Baltimore Avenue or Pennsylvania Avenue public parking options in downtown Towson.",
+    "website": "https://thekpot.com/location/towson-west-pennsylvania/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://thekpot.com/location/towson-west-pennsylvania/"
+      }
+    ],
+    "photo": null,
+    "aliases": [
+      "KPOT Korean Barbeque & Hot Pot",
+      "KPOT Korean Barbecue & Hot Pot"
+    ],
+    "coordinates": [
+      39.400573,
+      -76.60272
+    ]
+  },
+  {
+    "id": "akira-hyattsville",
+    "name": "Akira Ramen — Hyattsville",
+    "neighborhood": "Hyattsville",
+    "address": "5334 Baltimore Ave",
+    "locality": "Hyattsville, MD",
+    "cuisine": "Japanese",
+    "price": 2,
+    "tags": [
+      "Ramen",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A Japanese ramen and izakaya restaurant serving several styles of broth and small plates.",
+    "knownFor": "Tonkotsu and spicy ramen with house-made noodles.",
+    "hours": "Check the ordering page for current hours.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://hyattsvillewire.com/2025/04/21/akira-ramen-hyattsville-opening/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.ubereats.com/store/akira-ramen-%26-sushi-hyattsville-5334-baltimore-avenues/3h0LmnL0XmWY1oZauDmWAQ"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      38.954217,
+      -76.940899
+    ]
+  },
+  {
+    "id": "naz-ritchie",
+    "name": "Naz’s Halal Food — Glen Burnie (6711 Ritchie Hwy)",
+    "neighborhood": "Glen Burnie",
+    "address": "6711 Ritchie Hwy",
+    "locality": "Glen Burnie, MD",
+    "cuisine": "Middle Eastern",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Halal"
+    ],
+    "description": "A New York–style halal counter serving rice platters, gyros and sandwiches.",
+    "knownFor": "Chicken or lamb over rice with white sauce.",
+    "hours": "Sun–Thu 10:30 am–2 am. Fri–Sat 10:30 am–4 am.",
+    "parking": "Use the shared customer lot and follow posted signs.",
+    "website": "https://nazshalal.com/",
+    "menus": [
+      {
+        "label": "Menu",
+        "url": "https://www.ubereats.com/store/nazs-halal-food-ritchie-highway/mvFFSZ0qXOC2Y5XVDli6nw"
+      }
+    ],
+    "photo": null,
+    "coordinates": [
+      39.191607,
+      -76.6107
+    ]
   }
 ]

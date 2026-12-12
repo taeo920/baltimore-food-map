@@ -10,6 +10,8 @@ From this folder, run `python3 -m http.server 4178 --directory docs` and visit [
 
 Edit [docs/restaurants.json](docs/restaurants.json). Each restaurant has a permanent ID, a name, a neighborhood, a street address, coordinates in latitude/longitude order, a cuisine, tags, dietary options, and a price tier from 1 (budget) to 4 (splurge). Price is an editorial estimate. The default guide order follows the array. Each menu has a label and URL. Leave `knownFor` empty to hide that section and set `photo` to `null` to use the cuisine illustration.
 
+Give each branch its own ID and add its city and state in `locality`. The map opens over Baltimore. **Fit restaurants on map** shows the full extent of the current results, including branches outside the city.
+
 The starter addresses and regular hours were checked in December 2026 against the linked restaurant sites and listings. Coordinates are address-level matches from the [US Census Geocoder](https://geocoding.geo.census.gov/geocoder/). Dietary categories indicate menu options. Restaurant-specific notes appear where published.
 
 Favorites, visits and want-to-go entries use browser local storage. Each browser profile keeps its own lists. Keep restaurant IDs stable when editing the directory.
