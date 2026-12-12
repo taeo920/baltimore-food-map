@@ -1,0 +1,366 @@
+[
+  {
+    "id": "woodberry",
+    "name": "Woodberry Kitchen",
+    "neighborhood": "Woodberry",
+    "address": "2010 Clipper Park Rd",
+    "coordinates": [
+      39.331922,
+      -76.644459
+    ],
+    "cuisine": "Mid-Atlantic",
+    "price": 3,
+    "tags": [
+      "Farm to table",
+      "Date night"
+    ],
+    "diet": [],
+    "description": "A mill-side tavern with a seasonal menu built around Chesapeake growers and watermen.",
+    "knownFor": "The Tavern burger, regional oysters and whatever the local harvest brings.",
+    "hours": "Wed–Sat 5–9:30 pm. Holiday service varies.",
+    "parking": "Follow the Clipper Mill visitor parking signs and allow time to walk through the mill complex.",
+    "website": "https://www.woodberrykitchen.com/",
+    "menus": [
+      {
+        "label": "Tavern menus",
+        "url": "https://www.woodberrykitchen.com/tavern"
+      }
+    ],
+    "photo": {
+      "src": "assets/photos/woodberry.jpg",
+      "title": "Grilled Oysters at Woodberry Kitchen, Baltimore.jpg",
+      "author": "kslee",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Grilled_Oysters_at_Woodberry_Kitchen,_Baltimore.jpg",
+      "alt": "Oysters cooking over the grill at Woodberry Kitchen"
+    }
+  },
+  {
+    "id": "thames",
+    "name": "Thames Street Oyster House",
+    "neighborhood": "Fell’s Point",
+    "address": "1728 Thames St",
+    "coordinates": [
+      39.281924,
+      -76.59254
+    ],
+    "cuisine": "Seafood",
+    "price": 4,
+    "tags": [
+      "Raw bar",
+      "Waterfront",
+      "Date night"
+    ],
+    "diet": [],
+    "description": "A waterfront rowhouse serving a changing raw bar and seafood from Maryland to New England.",
+    "knownFor": "Oysters by the piece and the New England lobster roll.",
+    "hours": "Mon–Thu 4:30–9:30 pm. Fri–Sun lunch 11:30 am–2:30 pm and dinner 5–9:30 pm. Raw bar between services. Check holiday closures.",
+    "parking": "Try the paid parking near Caroline Street and walk east along the waterfront.",
+    "website": "https://www.thamesstreetoysterhouse.com/",
+    "menus": [
+      {
+        "label": "Seasonal menus",
+        "url": "https://www.thamesstreetoysterhouse.com/menus.htm"
+      }
+    ],
+    "photo": {
+      "src": "assets/photos/thames.jpg",
+      "title": "Thames Street Oyster House (49022115462).jpg",
+      "author": "Paul Sableman from St. Louis, MO",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thames_Street_Oyster_House_(49022115462).jpg",
+      "alt": "Thames Street Oyster House storefront in Fell’s Point"
+    }
+  },
+  {
+    "id": "chaps",
+    "name": "Chaps Pit Beef",
+    "neighborhood": "Pulaski Industrial Area",
+    "address": "720 Mapleton Ave",
+    "coordinates": [
+      39.301271,
+      -76.547298
+    ],
+    "cuisine": "Barbecue",
+    "price": 1,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [],
+    "description": "Charcoal-grilled beef, sliced thin and piled high at this East Baltimore pit stop.",
+    "knownFor": "A pit beef sandwich with raw onion and horseradish tiger sauce.",
+    "hours": "Daily from 10:30 am. Call 410-483-2379 for closing time. Closed Easter, Thanksgiving and Christmas.",
+    "parking": "Use the restaurant lot off Mapleton Avenue.",
+    "website": "https://chapspitbeef.com/locations/baltimore/",
+    "menus": [
+      {
+        "label": "Baltimore menu",
+        "url": "https://chapspitbeef.com/menu/baltimore/"
+      }
+    ],
+    "photo": {
+      "src": "assets/photos/chaps.jpg",
+      "title": "Chaps pit beef sandwich - 2645928619.jpg",
+      "author": "Krista",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chaps_pit_beef_sandwich_-_2645928619.jpg",
+      "alt": "Sliced pit beef sandwich at Chaps"
+    }
+  },
+  {
+    "id": "ekiben",
+    "name": "Ekiben",
+    "neighborhood": "Fell’s Point",
+    "address": "1622 Eastern Ave",
+    "coordinates": [
+      39.285577,
+      -76.59512
+    ],
+    "cuisine": "Asian fusion",
+    "price": 2,
+    "tags": [
+      "Counter service",
+      "Takeout"
+    ],
+    "diet": [
+      "Vegan",
+      "Vegetarian",
+      "Gluten free"
+    ],
+    "description": "A small Eastern Avenue storefront serving fried chicken and spicy tofu in steamed buns and rice bowls.",
+    "knownFor": "The Neighborhood Bird, a Taiwanese curry fried chicken bun with sambal mayo and pickles.",
+    "hours": "Mon–Thu 11 am–3:30 pm and 4:30–10 pm. Fri–Sat same lunch, dinner until 11 pm. Closed Sunday.",
+    "parking": "Look for a signed metered space on Eastern Avenue or Broadway.",
+    "website": "https://www.ekibenbaltimore.com/",
+    "menus": [
+      {
+        "label": "Food menu",
+        "url": "https://www.ekibenbaltimore.com/menu"
+      }
+    ],
+    "photo": null,
+    "dietNote": "Ekiben labels dishes gluten-friendly and notes possible cross-contact."
+  },
+  {
+    "id": "helmand",
+    "name": "The Helmand",
+    "neighborhood": "Mount Vernon",
+    "address": "806 N Charles St",
+    "coordinates": [
+      39.299169,
+      -76.61586
+    ],
+    "cuisine": "Afghan",
+    "price": 2,
+    "tags": [
+      "Date night",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian",
+      "Vegan"
+    ],
+    "description": "An Afghan dining room on Charles Street serving spiced lamb, baked rice and vegetable dishes since 1989.",
+    "knownFor": "Kaddo borwani, sweet pan-fried pumpkin served over garlicky yogurt.",
+    "hours": "Tue–Sat 5–10 pm. Sun 4–9 pm. Closed Monday.",
+    "parking": "Use the paid lot next door or metered spaces on Charles Street.",
+    "website": "https://www.thehelmand.com/",
+    "menus": [
+      {
+        "label": "Dinner menu",
+        "url": "https://www.thehelmand.com/#menu"
+      }
+    ],
+    "photo": {
+      "src": "assets/photos/helmand.jpg",
+      "title": "72a.Sunday.BaltimoreMD.7June2020.jpg",
+      "author": "Elvert Barnes",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:72a.Sunday.BaltimoreMD.7June2020.jpg",
+      "alt": "The Helmand storefront on North Charles Street"
+    }
+  },
+  {
+    "id": "papermoon",
+    "name": "Papermoon Diner",
+    "neighborhood": "Remington",
+    "address": "227 W 29th St",
+    "coordinates": [
+      39.322667,
+      -76.621019
+    ],
+    "cuisine": "American",
+    "price": 2,
+    "tags": [
+      "Brunch",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "Toys, mannequins and colorful collectibles surround the tables at this neighborhood diner.",
+    "knownFor": "Breakfast plates and thick milkshakes in a room packed with curiosities.",
+    "hours": "Wed–Thu 8 am–4 pm. Fri–Sun 8 am–6 pm. Closed Monday and Tuesday.",
+    "parking": "Start with the lot beside the diner on West 29th Street.",
+    "website": "https://papermoondiner24.com/",
+    "menus": [
+      {
+        "label": "Diner menu",
+        "url": "https://papermoondiner24.com/menu/"
+      }
+    ],
+    "photo": {
+      "src": "assets/photos/papermoon.jpg",
+      "title": "Papermoon Diner, Baltimore USA - panoramio.jpg",
+      "author": "The Erica Chang",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Papermoon_Diner,_Baltimore_USA_-_panoramio.jpg",
+      "alt": "The colorful exterior of Papermoon Diner"
+    }
+  },
+  {
+    "id": "samos",
+    "name": "Samos Restaurant",
+    "neighborhood": "Greektown",
+    "address": "600 Oldham St",
+    "coordinates": [
+      39.286,
+      -76.555816
+    ],
+    "cuisine": "Greek",
+    "price": 2,
+    "tags": [
+      "Neighborhood spot",
+      "Sit-down"
+    ],
+    "diet": [
+      "Vegetarian"
+    ],
+    "description": "A corner restaurant in Greektown where the Georgalas family has served grilled meats and seafood since 1977.",
+    "knownFor": "Grilled souvlaki and Greek specialties.",
+    "hours": "Mon–Sat 11 am–9 pm. Closed Sunday.",
+    "parking": "Check the posted street parking on Oldham Street and the surrounding blocks.",
+    "website": "https://www.samosrestaurant.com/",
+    "menus": [
+      {
+        "label": "Restaurant menu",
+        "url": "https://www.samosrestaurant.com/menu"
+      }
+    ],
+    "photo": {
+      "src": "assets/photos/samos.jpg",
+      "title": "Samos Restaurant 01.JPG",
+      "author": "Bohemian Baltimore",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Samos_Restaurant_01.JPG",
+      "alt": "Samos Restaurant in Greektown"
+    }
+  },
+  {
+    "id": "golden",
+    "name": "Golden West Cafe",
+    "neighborhood": "Hampden",
+    "address": "1105 W 36th St",
+    "coordinates": [
+      39.331011,
+      -76.633925
+    ],
+    "cuisine": "Southwestern",
+    "price": 2,
+    "tags": [
+      "Brunch",
+      "Neighborhood spot"
+    ],
+    "diet": [
+      "Vegetarian",
+      "Vegan",
+      "Gluten free"
+    ],
+    "description": "Southwestern comfort food and an extensive vegan selection in the heart of Hampden.",
+    "knownFor": "Sopaipilla enchiladas, High Mesa polenta and vegan desserts.",
+    "hours": "Sun–Mon 9 am–9 pm. Tue and Thu 11 am–9 pm. Wed 4–9 pm. Fri–Sat 9 am–10 pm.",
+    "parking": "Look for metered spaces along West 36th Street. Check side-street permit signs.",
+    "website": "https://www.goldenwestcafe.com/",
+    "menus": [
+      {
+        "label": "Cafe menu",
+        "url": "https://www.goldenwestcafe.com/dine-with-us/menu"
+      }
+    ],
+    "photo": null,
+    "dietNote": "Golden West notes that its shared fryers can introduce trace allergens."
+  },
+  {
+    "id": "captain",
+    "name": "Captain James Seafood Palace",
+    "neighborhood": "Canton",
+    "address": "2127 Boston St",
+    "coordinates": [
+      39.284396,
+      -76.586634
+    ],
+    "cuisine": "Seafood",
+    "price": 3,
+    "tags": [
+      "Waterfront",
+      "Neighborhood spot"
+    ],
+    "diet": [],
+    "description": "A ship-shaped seafood restaurant near the waterfront between Canton and Fell’s Point.",
+    "knownFor": "Maryland crab dishes served aboard a landlocked ship.",
+    "hours": "Mon–Thu 10 am–10 pm. Fri 10 am–11 pm. Sat 9 am–11 pm. Sun 9 am–10 pm.",
+    "parking": "Guest parking is available across from the restaurant.",
+    "website": "https://www.captainjameslanding.com/",
+    "menus": [
+      {
+        "label": "Restaurant menus",
+        "url": "https://www.captainjameslanding.com/menus/"
+      }
+    ],
+    "photo": {
+      "src": "assets/photos/captain.jpg",
+      "title": "(2026-04-30) Take-out waiting area at Captain James Landing (Seafood Palace), 2127 Boston Street, Baltimore, Maryland 01.jpg",
+      "author": "Deans Charbal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:(2026-04-30)_Take-out_waiting_area_at_Captain_James_Landing_(Seafood_Palace),_2127_Boston_Street,_Baltimore,_Maryland_01.jpg",
+      "alt": "The takeout counter at Captain James"
+    }
+  },
+  {
+    "id": "dylan",
+    "name": "Dylan’s Oyster Cellar",
+    "neighborhood": "Hampden",
+    "address": "3601 Chestnut Ave",
+    "coordinates": [
+      39.331314,
+      -76.629331
+    ],
+    "cuisine": "Seafood",
+    "price": 3,
+    "tags": [
+      "Raw bar",
+      "Happy hour"
+    ],
+    "diet": [],
+    "description": "A neighborhood oyster bar on the eastern end of the Avenue, with a short seasonal dinner menu.",
+    "knownFor": "Freshly shucked oysters, Maryland coddies and a smashburger.",
+    "hours": "Tue–Sat 5–10 pm. Closed Sunday and Monday.",
+    "parking": "Look for signed spaces along Chestnut Avenue or the metered section of West 36th Street.",
+    "website": "https://dylansoyster.com/",
+    "menus": [
+      {
+        "label": "Seasonal menu",
+        "url": "https://dylansoyster.com/"
+      }
+    ],
+    "photo": null
+  }
+]
